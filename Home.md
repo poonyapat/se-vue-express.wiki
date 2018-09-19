@@ -4,5 +4,5 @@
 
 ###  UI Flow
 ![](https://www.img.live/images/2018/09/19/faS1PZ.th.png)
-![uiFlow](https://www.img.live/images/2018/09/19/faS1PZ.png)
 
+`https://www.img.live/images/2018/09/19/faS1PZ.png`
